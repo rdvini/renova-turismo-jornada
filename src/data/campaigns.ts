@@ -39,7 +39,7 @@ export const campaigns: Campaign[] = [
     image: cardBlackFriday,
     date: "16 a 27 de Novembro de 2026",
     badge: "Black Friday",
-    published: true,
+    published: false,
   },
   {
     id: "mexico-padre-antonio-maria",
