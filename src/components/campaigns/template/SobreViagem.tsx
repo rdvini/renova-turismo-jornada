@@ -42,7 +42,9 @@ const SobreViagem = () => {
             <h3 className="font-heading font-semibold text-primary mb-2">Significado</h3>
             <p className="font-body text-muted-foreground text-sm">
               {/* EDITAR: Significado espiritual/cultural */}
-              Descreva aqui o significado especial desta viagem para os participantes.
+              Um encontro com a história, as paisagens e os povos que transformaram um país.
+              Uma viagem que amplia o olhar, aproxima o grupo e permanece na memória muito
+              depois do retorno.
             </p>
           </div>
         </div>
